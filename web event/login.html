@@ -1,0 +1,32 @@
+<!-- login.html -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Login</title>
+    <link rel="stylesheet" href="event.css">
+    <script>
+        function validateLoginForm() {
+            const form = document.forms["loginForm"];
+            const email = form["email"].value.trim();
+            const password = form["password"].value.trim();
+            if (!email || !password) {
+                document.getElementById("error").textContent = "Email and password are required.";
+                return false;
+            }
+            return true;
+        }
+    </script>
+</head>
+<body>
+    <div class="form-container">
+        <h2>Login</h2>
+        <form name="loginForm" action="login.php" method="post" onsubmit="return validateLoginForm()">
+            <input type="email" name="email" placeholder="Email">
+            <input type="password" name="password" placeholder="Password">
+            <p id="error" class="error"></p>
+            <button type="submit">Login</button>
+        </form>
+    </div>
+</body>
+</html>
+

@@ -1,0 +1,92 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Event Management System</title>
+    <link rel="stylesheet" href="event.css">
+</head>
+<body>
+    <header>
+        <h1>Event Management System</h1>
+        <nav>
+            <a href="register.html">Register</a>
+            <a href="login.html">Login</a>
+            <a href="events.php">Events</a>
+        </nav>
+    </header>
+    <main>
+        <section class="intro">
+            <h2>Welcome!</h2>
+            <p>Register and manage university events with ease.</p>
+        </section>
+    </main>
+</body>
+</html>
+
+<!-- register.html -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Registration</title>
+    <link rel="stylesheet" href="event.css">
+    <script>
+        function validateRegisterForm() {
+            const form = document.forms["registerForm"];
+            const name = form["name"].value.trim();
+            const email = form["email"].value.trim();
+            const password = form["password"].value.trim();
+            if (!name || !email || !password) {
+                document.getElementById("error").textContent = "All fields are required.";
+                return false;
+            }
+            return true;
+        }
+    </script>
+</head>
+<body>
+    <div class="form-container">
+        <h2>Create an Account</h2>
+        <form name="registerForm" action="register.php" method="post" onsubmit="return validateRegisterForm()">
+            <input type="text" name="name" placeholder="Full Name">
+            <input type="email" name="email" placeholder="Email">
+            <input type="password" name="password" placeholder="Password">
+            <p id="error" class="error"></p>
+            <button type="submit">Register</button>
+        </form>
+    </div>
+</body>
+</html>
+
+<!-- login.html -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Login</title>
+    <link rel="stylesheet" href="event.css">
+    <script>
+        function validateLoginForm() {
+            const form = document.forms["loginForm"];
+            const email = form["email"].value.trim();
+            const password = form["password"].value.trim();
+            if (!email || !password) {
+                document.getElementById("error").textContent = "Email and password are required.";
+                return false;
+            }
+            return true;
+        }
+    </script>
+</head>
+<body>
+    <div class="form-container">
+        <h2>Login</h2>
+        <form name="loginForm" action="login.php" method="post" onsubmit="return validateLoginForm()">
+            <input type="email" name="email" placeholder="Email">
+            <input type="password" name="password" placeholder="Password">
+            <p id="error" class="error"></p>
+            <button type="submit">Login</button>
+        </form>
+    </div>
+</body>
+</html>
+

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Events - Home</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        function bookEvent(name) {
+            alert("Thanks for booking the " + name + " event!");
+        }
+    </script>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">Welcome</a></li>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="plan.html">Plan Your Event</a></li>
+        </ul>
+    </nav>
+
+    <section>
+        <h2>Our Events</h2>
+        <div class="events">
+            <div class="event">
+                <h3>Wedding</h3>
+                <img src="https://up.yimg.com/ib/th?id=OIP.UmjrlM97_BDeahva5vs1AwHaE8&pid=Api&rs=1&c=1&qlt=95&w=174&h=116" alt="Wedding">
+                <button onclick="bookEvent('Wedding')">Book Now</button>
+            </div>
+            <div class="event">
+                <h3>Birthday Party</h3>
+                <img src="https://tse2.mm.bing.net/th?id=OIP.D8VY0JyLyvgCs5kYYtggvQHaHa&pid=Api&P=0&h=220" alt="Birthday">
+                <button onclick="bookEvent('Birthday Party')">Book Now</button>
+            </div>
+            <div class="event">
+                <h3>Corporate Meeting</h3>
+                <img src="https://tse1.mm.bing.net/th?id=OIP.4CISjV0N_sso94M1OFHxawHaE-&pid=Api&P=0&h=220" alt="Corporate Meeting">
+                <button onclick="bookEvent('Corporate Meeting')">Book Now</button>
+            </div>
+            <div class="event">
+                <h3>Concert</h3>
+                <img src="https://tse3.mm.bing.net/th?id=OIP.ZbOreueYkDmBkB6T8wxXFgHaE8&pid=Api&P=0&h=220" alt="Concert">
+                <button onclick="bookEvent('Concert')">Book Now</button>
+            </div>
+            <div class="event">
+                <h3>Exhibition</h3>
+                <img src="https://tse4.mm.bing.net/th?id=OIP.u7mPmgSlXNMG7ITIMG6EhAHaE8&pid=Api&P=0&h=220" alt="Exhibition">
+                <button onclick="bookEvent('Exhibition')">Book Now</button>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
