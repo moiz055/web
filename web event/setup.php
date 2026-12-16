@@ -2,7 +2,7 @@
 $servername = "localhost";
 $username = "root";       // Change this if your DB has a different user
 $password = "";           // Add your MySQL password if required
-$dbname = "event_db";
+$dbname = "event_management";
 
 // Create connection
 $conn = new mysqli($servername, $username, $password);

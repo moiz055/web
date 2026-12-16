@@ -16,7 +16,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         $hashedPassword = password_hash($password, PASSWORD_DEFAULT);
 
         // Database connection
-        $conn = new mysqli("localhost", "your_username", "your_password", "your_database_name");
+        $conn = new mysqli("localhost", "root", "", "event_management");
 
         if ($conn->connect_error) {
             die("Connection failed: " . $conn->connect_error);
